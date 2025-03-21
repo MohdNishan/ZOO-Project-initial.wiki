@@ -1,7 +1,3 @@
-
-
-
-
 # ZOO-Project Testing Documentation
 
 This page documents the automated tests for validating WPS services in ZOO-Project. These tests ensure compliance with WPS standards and help detect potential issues. The tests cover:
@@ -41,13 +37,13 @@ The `test_zoo.py` script automates API testing and expands on the tests covered 
 | POST      | Execute (ijson_o) | ✅ `test_execute_process_success` |
 | POST      | Execute (igml_o) | ✅ `test_execute_process_igml_o` |
 | POST      | Execute (ir_o) | ✅ `test_execute_process_success` |
-| POST      | Execute (ir_or) | ❌ Not implemented |
-| POST      | Execute (irb_o) | ❌ Not implemented |
-| POST      | Execute (irb_or) | ❌ Not implemented |
+| POST      | Execute (ir_or) | ✅ test_execute_process_ir_or |
+| POST      | Execute (irb_o) | ✅ test_execute_process_irb_o |
+| POST      | Execute (irb_or) | ✅ test_execute_process_irb_or |
 | POST      | Execute (ir_o_async) | ✅ `test_execute_process_async` |
-| POST      | Execute (ir_or_async) | ❌ Not implemented |
-| POST      | Execute (irb_o_async) | ❌ Not implemented |
-| POST      | Execute (irb_or_async) | ❌ Not implemented |
+| POST      | Execute (ir_or_async) | ✅ test_execute_process_ir_or_async |
+| POST      | Execute (irb_o_async) | ✅ test_execute_process_irb_o_async |
+| POST      | Execute (irb_or_async) | ✅ test_execute_process_irb_or_async|
 | Concurrency | Multiple GetCapabilities Requests | ✅ `test_concurrent_get_capabilities` |
 | Concurrency | High-load GetCapabilities Requests | ✅ `test_high_load_get_capabilities` |
 | Error Handling | GetCapabilities with multiple services | ✅ `test_get_capabilities_invalid_services` |
@@ -61,13 +57,10 @@ The `test_zoo.py` script automates API testing and expands on the tests covered 
 
 ---
 
-## **Next Steps**
-The following tests are **missing in `test_zoo.py`** and need to be implemented:
+The following tests have now been implemented in test_zoo.py:
 - `Execute (ir_or)`
 - `Execute (irb_o)`
 - `Execute (irb_or)`
 - `Execute (ir_or_async)`
 - `Execute (irb_o_async)`
 - `Execute (irb_or_async)`
-- Additional error handling for invalid output formats and missing inputs.
-- More high-load testing scenarios for async requests.
