@@ -27,8 +27,8 @@ The `run.sh` script includes the following tests for WPS services:
 
 ---
 
-## **Implemented Tests in `test_zoo.py`**
-The `test_zoo.py` script automates API testing and expands on the tests covered in `run.sh`. It includes additional tests for concurrency, schema validation, and various error scenarios. Below is a comparison:
+## **Implemented Tests in `test_zoo_1.py`**
+The `test_zoo_1.py` script automates API testing and expands on the tests covered in `run.sh`. It includes additional tests for concurrency, schema validation, and various error scenarios. Below is a comparison:
 
 | Test Type | Request | Implemented in `test_zoo.py` |
 |-----------|---------|------------------------------|
@@ -71,5 +71,5 @@ The test_zoo_1.py tests for WPS 1.0 have been migrated to test_zoo_2.py for WPS 
 | POST      | Execute (irb_o_async) | ✅ `test_execute_process`|
 | POST      | Execute (irb_or_async) | ✅ `test_execute_process`|     
 
-
+These tests are now fully integrated into the WPS 2.0 framework, ensuring compatibility and correctness.
 
