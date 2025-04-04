@@ -57,10 +57,12 @@ The `test_zoo.py` script automates API testing and expands on the tests covered 
 
 ---
 
-The following tests have now been implemented in test_zoo.py:
-- `Execute (ir_or)`
-- `Execute (irb_o)`
-- `Execute (irb_or)`
-- `Execute (ir_or_async)`
-- `Execute (irb_o_async)`
-- `Execute (irb_or_async)`
+## Migrated Tests to WPS 2.0 in test_zoo_2.py
+The test_zoo_1.py tests for WPS 1.0 have been migrated to test_zoo_2.py for WPS 2.0. The following tests are included:
+
+| Test Type | Request | Implemented in `run.sh` |
+|-----------|---------|----------------------|
+| KVP       | GetCapabilities | ✅ |
+
+
+
