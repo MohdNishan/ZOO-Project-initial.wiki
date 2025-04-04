@@ -62,7 +62,14 @@ The test_zoo_1.py tests for WPS 1.0 have been migrated to test_zoo_2.py for WPS 
 
 | Test Type | Request | Implemented in `run.sh` |
 |-----------|---------|----------------------|
-| KVP       | GetCapabilities | ✅ |
+| KVP       | GetCapabilities | ✅ `test_get_capabilities_success`|
+| KVP       | DescribeProcess | ✅ `test_describe_process_success`|
+| POST      | Execute (ir_or) | ✅ `test_execute_process`|
+| POST      | Execute (irb_o) | ✅ `test_execute_process`|
+| POST      | Execute (irb_or) | ✅ `test_execute_process`|
+| POST      | Execute (ir_or_async) | ✅ `test_execute_process`|
+| POST      | Execute (irb_o_async) | ✅ `test_execute_process`|
+| POST      | Execute (irb_or_async) | ✅ `test_execute_process`|     
 
 
 
